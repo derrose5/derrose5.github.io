@@ -247,6 +247,10 @@ h2 {
   margin-bottom: 16px;
 }
 
+#biography .section-body p {
+  text-align: justify;
+}
+
 .note {
   padding: 14px 16px;
   color: var(--accent-dark);
